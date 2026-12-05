@@ -9112,3 +9112,65 @@ body:has(.consult-hero) .purpose-section .purpose-audience p{
   body:has(.consult-hero) .purpose-section .purpose-heading>p:last-child{font-size:15px!important}
   body:has(.consult-hero) .purpose-section .purpose-audience{padding:21px!important}
 }
+
+
+/* Shared CTA system: consistent IBM blue, readable labels and accessible hit areas. */
+:is(a,button).button-primary,
+:is(a,button).cs-button,
+:is(a,button).contact-button,
+:is(a,button).primary,
+:is(a,button).btn-primary,
+:is(a,button).book,
+:is(a,button).action:not(.secondary),
+.site-header .header-cta{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:9px!important;
+  min-height:46px!important;padding:0 18px!important;
+  border:1px solid #0043CE!important;border-radius:0!important;
+  background:#0043CE!important;color:#FFFFFF!important;
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;font-size:14px!important;font-weight:600!important;line-height:1.25!important;
+  text-decoration:none!important;text-shadow:none!important;box-shadow:none!important;
+  cursor:pointer;transition:background-color .16s ease,border-color .16s ease,color .16s ease!important;
+}
+:is(a,button).button-primary:hover,
+:is(a,button).cs-button:hover,
+:is(a,button).contact-button:hover,
+:is(a,button).primary:hover,
+:is(a,button).btn-primary:hover,
+:is(a,button).book:hover,
+:is(a,button).action:not(.secondary):hover,
+.site-header .header-cta:hover{
+  background:#002D9C!important;border-color:#002D9C!important;color:#FFFFFF!important;
+}
+:is(a,button).button-primary:focus-visible,
+:is(a,button).cs-button:focus-visible,
+:is(a,button).contact-button:focus-visible,
+:is(a,button).primary:focus-visible,
+:is(a,button).btn-primary:focus-visible,
+:is(a,button).book:focus-visible,
+:is(a,button).action:focus-visible,
+.site-header .header-cta:focus-visible{
+  outline:3px solid #0F62FE!important;outline-offset:3px!important;
+}
+:is(a,button).action.secondary{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  min-height:46px!important;padding:0 18px!important;border:1px solid #0043CE!important;border-radius:0!important;
+  background:#FFFFFF!important;color:#0043CE!important;font:600 14px/1.25 "IBM Plex Sans",Arial,sans-serif!important;
+  text-decoration:none!important;box-shadow:none!important;
+}
+:is(a,button).action.secondary:hover{background:#EDF5FF!important;border-color:#002D9C!important;color:#002D9C!important}
+:is(a,button).cs-text-link,
+:is(a,button).contact-text-link,
+:is(a,button).text-link,
+:is(a,button).alink{
+  color:#0043CE!important;text-decoration:underline!important;text-decoration-thickness:1px!important;text-underline-offset:4px!important;
+  font-weight:600!important;
+}
+:is(a,button).cs-text-link:hover,
+:is(a,button).contact-text-link:hover,
+:is(a,button).text-link:hover,
+:is(a,button).alink:hover{color:#002D9C!important}
+@media(max-width:560px){
+ :is(a,button).button-primary,:is(a,button).cs-button,:is(a,button).contact-button,
+ :is(a,button).primary,:is(a,button).btn-primary,:is(a,button).book,
+ :is(a,button).action:not(.secondary),:is(a,button).action.secondary{min-height:46px!important}
+}
