@@ -9174,3 +9174,14 @@ body:has(.consult-hero) .purpose-section .purpose-audience p{
  :is(a,button).primary,:is(a,button).btn-primary,:is(a,button).book,
  :is(a,button).action:not(.secondary),:is(a,button).action.secondary{min-height:46px!important}
 }
+
+
+/* Secondary CTA treatment for standalone pages that use the shared class. */
+:is(a,button).secondary:not(.action){
+ display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 16px;
+ border:1px solid #0043CE!important;border-radius:0!important;background:#FFFFFF!important;color:#0043CE!important;
+ font-family:"IBM Plex Sans",Arial,sans-serif!important;font-size:14px!important;font-weight:600!important;
+ text-decoration:none!important;box-shadow:none!important;
+}
+:is(a,button).secondary:not(.action):hover{background:#EDF5FF!important;border-color:#002D9C!important;color:#002D9C!important}
+:is(a,button).secondary:not(.action):focus-visible{outline:3px solid #0F62FE!important;outline-offset:3px!important}
