@@ -92,3 +92,22 @@
  .work-card h3{font-size:25px}
  .closing{padding-block:60px}
 }
+
+
+/* Long-form homepage FAQ: readable editorial rows, not compressed accordions. */
+.faq-section{padding-block:104px}
+.faq-inner .section-intro{margin-bottom:42px}
+.faq-list{max-width:1040px;border-top:1px solid var(--line)}
+.faq-list details{border-bottom:1px solid var(--line);padding:0}
+.faq-list summary{position:relative;display:flex;align-items:center;justify-content:space-between;gap:24px;cursor:pointer;list-style:none;padding:25px 4px;font-size:20px;font-weight:600;line-height:1.4;letter-spacing:-.02em}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary:after{content:"+";flex:0 0 auto;color:var(--blue);font-size:28px;font-weight:400;line-height:1}
+.faq-list details[open] summary:after{content:"−"}
+.faq-list details p{max-width:850px;margin:0;padding:0 44px 26px 4px;color:#525252;font-size:16px;line-height:1.75}
+.faq-list summary:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+@media(max-width:700px){
+ .faq-section{padding-block:68px}
+ .faq-inner .section-intro{margin-bottom:28px}
+ .faq-list summary{padding:20px 2px;font-size:17px}
+ .faq-list details p{padding:0 30px 22px 2px;font-size:15px}
+}
