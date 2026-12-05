@@ -31,3 +31,11 @@
  .site-header .primary-nav{padding:10px 16px 18px}
 }
 @media(max-width:390px){.site-header .brand-logo{width:145px}.site-header .header-cta{font-size:10px;padding:0 8px}}
+
+
+/* Header CTA uses the darker Carbon blue for WCAG AA contrast with white text. */
+.site-header .header-cta{background:#0043CE!important;border-color:#0043CE!important;color:#FFFFFF!important;min-height:46px!important}
+.site-header .header-cta:hover{background:#002D9C!important;border-color:#002D9C!important;color:#FFFFFF!important}
+.site-header .header-cta:focus-visible{outline:3px solid #0F62FE!important;outline-offset:3px!important}
+.site-header .primary-nav a:focus-visible{outline:2px solid #0F62FE!important;outline-offset:3px!important}
+@media(max-width:560px){.site-header .header-cta{min-height:42px!important;font-size:12px!important;padding:0 10px!important}}
