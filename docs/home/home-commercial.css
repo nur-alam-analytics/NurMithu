@@ -195,3 +195,10 @@ html{scroll-padding-top:88px}body{color:var(--carbon-ink);-webkit-font-smoothing
 .hero-media .hero-signature small{font-size:12px;line-height:1.45;color:#6f6f6f}
 @media(max-width:980px){.hero-media{margin-top:0}.hero-media .hero-signature{margin-top:18px}}
 @media(max-width:700px){.hero-media{margin-top:0}.hero-media .hero-signature{width:100%;max-width:none;margin:18px 0 0;padding:14px}.hero-media .hero-signature img{width:64px;height:64px;flex-basis:64px}.hero-media .hero-signature strong{font-size:16px}.hero-media .hero-signature span{font-size:12px}.hero-media .hero-signature small{font-size:11px}}
+
+
+/* Align the hero message with the top edge of the video for one clear visual start. */
+.hero{align-items:start}
+.hero-copy{align-self:start}
+.hero-media{align-self:start;margin-top:0}
+@media(max-width:980px){.hero{align-items:start}.hero-media{margin-top:0}}
