@@ -31,3 +31,51 @@
 @media(max-width:900px){.testimonial-grid{grid-template-columns:1fr}.testimonial-card{min-height:0}.brand-trust-heading{align-items:flex-start;flex-direction:column;gap:10px}}
 @media(max-width:700px){.brand-trust-inner,.testimonial-inner{width:calc(100% - 40px)}.brand-trust-strip{padding:44px 0}.testimonial-section{padding:62px 0}.brand-market-group{gap:22px}.brand-wordmark{font-size:13px}}
 @media(prefers-reduced-motion:reduce){.brand-marquee-track{animation:none;flex-wrap:wrap;width:auto}.brand-marquee{overflow:visible}}
+
+
+/* Proof and brand visibility: make the logo ribbon a real credibility section. */
+.brand-trust-strip{padding:76px 0 82px}
+.brand-trust-inner,.testimonial-inner{width:min(1380px,calc(100% - 88px))}
+.brand-trust-heading{align-items:flex-end;margin-bottom:38px;gap:30px}
+.brand-trust-kicker,.testimonial-kicker{font-size:12px;letter-spacing:.12em}
+.brand-trust-heading h2{font-size:clamp(28px,3vw,38px);line-height:1.12}
+.brand-marquee-track{gap:46px;animation-duration:105s}
+.brand-market-group{gap:38px;padding-right:38px}
+.brand-logo-item{gap:12px;min-height:58px;filter:none;opacity:1}
+.brand-logo-image{width:34px;height:34px;object-fit:contain}
+.brand-wordmark{font-size:18px;font-weight:650;letter-spacing:-.03em;color:#161616}
+.testimonial-section{padding:104px 0}
+.testimonial-heading{max-width:860px;margin-bottom:44px}
+.testimonial-heading h2{font-size:clamp(38px,4vw,56px);line-height:1.08}
+.testimonial-heading p{font-size:18px;line-height:1.7}
+.testimonial-grid{gap:20px}
+.testimonial-card{padding:34px}
+.testimonial-service{font-size:11px;letter-spacing:.1em}
+.testimonial-card blockquote{margin:28px 0 34px;font-size:16px;line-height:1.8}
+.testimonial-avatar{width:48px;height:48px;font-size:13px}
+.testimonial-attribution{gap:14px;padding-top:22px}
+.testimonial-attribution strong{font-size:15px}
+.testimonial-attribution div span{font-size:12px}
+.testimonial-brand-mark{font-size:15px;letter-spacing:.06em}
+@media(max-width:900px){
+ .testimonial-grid{grid-template-columns:1fr}
+ .testimonial-card{padding:30px}
+ .brand-trust-heading{align-items:flex-start}
+}
+@media(max-width:700px){
+ .brand-trust-inner,.testimonial-inner{width:calc(100% - 40px)}
+ .brand-trust-strip{padding:56px 0}
+ .brand-trust-heading{margin-bottom:28px}
+ .brand-trust-heading h2{font-size:28px}
+ .brand-market-group{gap:25px;padding-right:25px}
+ .brand-logo-item{gap:9px;min-height:48px}
+ .brand-logo-image{width:29px;height:29px}
+ .brand-wordmark{font-size:15px}
+ .testimonial-section{padding:70px 0}
+ .testimonial-heading h2{font-size:40px}
+ .testimonial-heading p{font-size:16px}
+ .testimonial-card{padding:25px}
+ .testimonial-card blockquote{font-size:15px;line-height:1.75}
+ .testimonial-attribution strong{font-size:14px}
+ .testimonial-brand-mark{font-size:13px}
+}
