@@ -111,3 +111,15 @@
   .brand-market-group{gap:28px;padding-right:28px}
   .brand-marquee-track{gap:34px}
 }
+
+/* Slightly larger market-reference marks, retaining the original ribbon design. */
+.brand-logo-image{width:56px;height:56px;flex-basis:56px}
+.brand-logo-item{gap:15px;min-height:78px}
+.brand-wordmark{font-size:20px}
+.brand-market-group{gap:46px;padding-right:46px}
+@media(max-width:700px){
+  .brand-logo-image{width:44px;height:44px;flex-basis:44px}
+  .brand-logo-item{gap:12px;min-height:64px}
+  .brand-wordmark{font-size:16px}
+  .brand-market-group{gap:30px;padding-right:30px}
+}
