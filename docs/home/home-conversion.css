@@ -142,3 +142,31 @@ body{background:#fff;color:var(--conv-ink)}
  .brand-marquee-track{animation:none}
  .hero-actions .button-primary:hover,.work-card:hover{transform:none}
 }
+
+
+/* Conversion refinement: make the offer immediately legible and the next step unmistakable. */
+.hero{padding-top:88px;padding-bottom:82px}
+.hero h1{max-width:850px;font-size:clamp(49px,5.3vw,76px);line-height:1.015;letter-spacing:-.062em}
+.hero h1 span{display:block;max-width:780px;margin-top:15px;font-size:.67em;line-height:1.16;font-weight:500;letter-spacing:-.045em;color:#393939}
+.hero-lede{max-width:670px;font-size:17px;line-height:1.72}
+.hero-actions{align-items:center;gap:24px}
+.hero-actions .button-primary{min-height:56px;padding-inline:24px;font-weight:600}
+.hero-proofline{display:flex;flex-wrap:wrap;gap:9px 18px;margin-top:23px;padding-top:16px;border-top:1px solid #d8d8d8}
+.hero-proofline span{display:inline-flex;align-items:center;gap:8px;color:#393939;font-size:11px;font-weight:600;line-height:1.5}
+.hero-proofline span:before{content:"";width:6px;height:6px;flex:0 0 6px;background:#0f62fe}
+.evidence .section-intro h2{max-width:470px}
+.problems .section-lede,.selected-work .section-lede{max-width:760px}
+.problem-grid a{transition:background .18s ease,border-color .18s ease}
+.problem-grid a:hover h3,.audience-card:hover h3{color:#0043ce}
+.closing{background:#111820}
+.closing h2{max-width:760px;font-size:clamp(36px,4.2vw,56px);line-height:1.06;letter-spacing:-.045em}
+.closing .button-primary{padding:0 24px;font-weight:600;box-shadow:0 3px 0 #002d9c}
+@media(max-width:760px){
+ .hero{padding-top:48px;padding-bottom:54px}
+ .hero h1{font-size:clamp(39px,10vw,55px)}
+ .hero h1 span{font-size:.72em;line-height:1.18}
+ .hero-lede{font-size:16px}
+ .hero-proofline{display:grid;grid-template-columns:1fr;gap:8px;margin-top:18px}
+ .closing-inner{align-items:flex-start}
+}
+@media(prefers-reduced-motion:reduce){.problem-grid a{transition:none}}
