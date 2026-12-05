@@ -4,3 +4,9 @@
 @media(max-width:980px){.cs-hero{grid-template-columns:1fr 230px;gap:30px}.cs-metric-grid{grid-template-columns:repeat(2,1fr);row-gap:18px}.cs-metric:nth-child(2){border-right:0}.cs-metric:nth-child(3){padding-left:0}.cs-section-heading{align-items:flex-start;flex-direction:column;gap:12px}}
 @media(max-width:700px){.cs-wrap{width:calc(100% - 40px)}.cs-hero{grid-template-columns:1fr;padding-block:52px 55px;gap:25px}.cs-hero h1{font-size:clamp(39px,10vw,54px)}.cs-lede{font-size:14px}.cs-actions{align-items:flex-start;flex-direction:column;gap:15px}.cs-metric-grid{padding-block:18px}.cs-metric{padding:4px 12px}.cs-metric:first-child,.cs-metric:nth-child(3){padding-left:0}.cs-metric strong{font-size:28px}.cs-metric span{font-size:10px}.cs-section,.cs-evaluate{padding-block:56px 62px}.cs-case-grid{grid-template-columns:1fr}.cs-card{padding:22px 19px}.cs-card h3{font-size:24px}.cs-metric-pair{gap:7px}.cs-metric-pair>div{padding:11px}.cs-metric-pair strong{font-size:20px}.cs-steps li{grid-template-columns:31px 1fr;gap:10px}.cs-cta{padding-block:50px}.cs-cta-inner{align-items:flex-start;flex-direction:column;gap:25px}.cs-cta-actions{width:100%}.cs-cta-actions .cs-button{white-space:normal;text-align:center}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Evidence previews on the case-study index */
+.cs-visual{margin:19px 0 0;border:1px solid #e0e0e0;background:#f4f4f4}
+.cs-visual img{display:block;width:100%;height:190px;object-fit:contain;padding:12px}
+.cs-visual figcaption{padding:8px 11px;border-top:1px solid #e0e0e0;background:#fff;color:#6f6f6f;font:500 8px/1.5 var(--cs-mono);letter-spacing:.07em}
+@media(max-width:700px){.cs-visual img{height:170px}}
