@@ -153,3 +153,11 @@
  .site-header .primary-nav a.active{border-left-color:#0043CE!important;background:#EDF5FF!important;color:#0043CE!important;font-weight:600!important}
 }
 @media(max-width:560px){.site-header .primary-nav{padding:10px 16px 18px!important}}
+
+
+/* Contextual return link retained below the universal header on detail pages. */
+.detail-back-wrap{width:min(1440px,calc(100% - 64px));margin:0 auto;padding:12px 0 0;font:500 13px/1.4 "IBM Plex Sans",Arial,sans-serif}
+.detail-back{display:inline-flex;align-items:center;min-height:30px;color:#0043CE!important;text-decoration:none!important;border-bottom:1px solid transparent;transition:color .16s ease,border-color .16s ease}
+.detail-back:hover{color:#002D9C!important;border-bottom-color:#002D9C}
+.detail-back:focus-visible{outline:2px solid #0F62FE!important;outline-offset:3px!important}
+@media(max-width:560px){.detail-back-wrap{width:calc(100% - 32px);padding-top:10px}}
