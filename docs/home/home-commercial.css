@@ -181,3 +181,11 @@ html{scroll-padding-top:88px}body{color:var(--carbon-ink);-webkit-font-smoothing
  .primary-nav a:after,.work-card,.engagement-card,.audience-card,.free-tool-card,.guides-grid a{transition:none!important}
  .work-card:hover,.engagement-card:hover,.audience-card:hover,.free-tool-card:hover,.guides-grid a:hover{transform:none}
 }
+
+/* Hero refinement: remove the grey decorative slab and use a restrained Carbon-blue accent. */
+.hero:before{
+ background-color:transparent;
+ background-image:linear-gradient(rgba(15,98,254,.075) 1px,transparent 1px),linear-gradient(90deg,rgba(15,98,254,.075) 1px,transparent 1px);
+}
+.video-frame{box-shadow:14px 14px 0 #e8efff}
+@media(max-width:700px){.video-frame{box-shadow:8px 8px 0 #e8efff}}
