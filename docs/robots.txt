@@ -3,6 +3,5 @@ Allow: /
 Disallow: /backup-original/
 Disallow: /archive/
 Disallow: /preview/
-Disallow: /home/
 
 Sitemap: https://nur-alam-analytics.github.io/sitemap.xml
