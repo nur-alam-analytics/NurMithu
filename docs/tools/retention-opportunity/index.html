@@ -21,6 +21,13 @@ header{background:#fff;border-bottom:1px solid var(--line)}.nav{min-height:66px;
 footer{border-top:1px solid var(--line);padding:22px 0 32px;color:var(--muted);font-size:13px}
 @media(max-width:800px){.layout{grid-template-columns:1fr}.results{position:static}.next-step{align-items:flex-start;flex-direction:column}}@media(max-width:520px){.wrap{width:calc(100% - 26px)}.nav{align-items:flex-start;flex-direction:column;padding:14px 0}.panel{padding:16px}.fields{grid-template-columns:1fr}.group{grid-column:1}.metrics{grid-template-columns:1fr 1fr}.hero{padding-top:36px}}
 .skip-link{position:absolute;left:16px;top:-60px;z-index:100;padding:10px 14px;background:#161616;color:#FFFFFF;border-radius:3px;font-size:13px}.skip-link:focus{top:12px;outline:3px solid #0F62FE;outline-offset:3px}
+
+/* Calculator controls: match the portfolio's high-contrast Carbon CTA system. */
+.btn,.next-step a{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 17px!important;border:1px solid #0043CE!important;border-radius:0!important;background:#0043CE!important;color:#FFFFFF!important;font:600 14px/1.25 "IBM Plex Sans",Arial,sans-serif!important;text-decoration:none!important;box-shadow:none!important;transition:background-color .16s ease,border-color .16s ease!important}
+.btn:hover,.next-step a:hover{background:#002D9C!important;border-color:#002D9C!important;color:#FFFFFF!important}
+.btn.secondary{background:#FFFFFF!important;border-color:#0043CE!important;color:#0043CE!important}
+.btn.secondary:hover{background:#EDF5FF!important;border-color:#002D9C!important;color:#002D9C!important}
+.btn:focus-visible,.next-step a:focus-visible{outline:3px solid #0F62FE!important;outline-offset:3px!important}
 </style>
 </head>
 <body>
